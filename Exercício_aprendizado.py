@@ -1,7 +1,7 @@
 import numpy as np
 
 # 1. Dados de Treinamento (x) e Respostas Corretas (y)
-# Queremos que a IA aprenda a regra: y = 3 * x
+# A IA deve aprender a regra: y = 3 * x
 X = np.array([[1.0], [2.0], [3.0], [4.0]]) # Entradas
 Y = np.array([[3.0], [6.0], [9.0], [12.0]]) # Respostas reais
 
@@ -16,7 +16,7 @@ taxa_aprendizado = 0.01
 epocas = 500
 n = X.shape[0] # Número de exemplos (4)
 
-print(#9881;️ Inicializando o neurônio...)
+print("#9881;️ Inicializando o neurônio...")
 print(f"Peso inicial: {W[0][0]:.4f} | Viés inicial: {b[0][0]:.4f}\n")
 
 # Loop de Treinamento
